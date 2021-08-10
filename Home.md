@@ -10,7 +10,6 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 
 ## Payment Methods
 * [Apple Pay](https://github.com/mollie/OpenCart/wiki/Apple-Pay)
-* Apple Pay Direct
 * Bancontact
 * Belfius
 * Credit Card
