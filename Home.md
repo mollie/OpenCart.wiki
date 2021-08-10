@@ -9,21 +9,22 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 * Plugin Configuration
 
 ## Payment Methods
-* [Apple Pay](https://github.com/mollie/OpenCart/wiki/Apple-Pay)
-* [Bancontact](https://github.com/mollie/OpenCart/wiki/Bancontact)
-* [Belfius](https://github.com/mollie/OpenCart/wiki/Belfius)
-* Credit Card
-* [EPS](https://github.com/mollie/OpenCart/wiki/EPS)
-* [Giropay](https://github.com/mollie/OpenCart/wiki/Giropay)
-* [iDEAL](https://github.com/mollie/OpenCart/wiki/iDEAL)
-* [KBC / CBC](https://github.com/mollie/OpenCart/wiki/KBC-CBC)
-* Klarna Pay Later
-* Klarna Slice It
-* [PayPal](https://github.com/mollie/OpenCart/wiki/PayPal)
-* [Przelewy24](https://github.com/mollie/OpenCart/wiki/Przelewy24)
-* [SEPA Bank Transfer](https://github.com/mollie/OpenCart/wiki/Banktransfer)
-* SEPA Direct Debit
-* [SOFORT](https://github.com/mollie/OpenCart/wiki/SOFORT)
+* ![Apple Pay](https://www.mollie.com/external/icons/payment-methods/applepay.png) [Apple Pay](https://github.com/mollie/OpenCart/wiki/Apple-Pay)
+* ![Bancontact](https://www.mollie.com/external/icons/payment-methods/bancontact.png) [Bancontact](https://github.com/mollie/OpenCart/wiki/Bancontact)
+* ![Belfius](https://www.mollie.com/external/icons/payment-methods/belfius.png) [Belfius](https://github.com/mollie/OpenCart/wiki/Belfius)
+* ![Apple Pay](https://www.mollie.com/external/icons/payment-methods/creditcard.png) Credit Card
+* ![EPS](https://www.mollie.com/external/icons/payment-methods/eps.png) [EPS](https://github.com/mollie/OpenCart/wiki/EPS)
+* ![Giftcard](https://www.mollie.com/external/icons/payment-methods/giftcard.png) Giftcard
+* ![Giropay](https://www.mollie.com/external/icons/payment-methods/giropay.png) [Giropay](https://github.com/mollie/OpenCart/wiki/Giropay)
+* ![iDEAL](https://www.mollie.com/external/icons/payment-methods/ideal.png) [iDEAL](https://github.com/mollie/OpenCart/wiki/iDEAL)
+* ![KBC/CBC](https://www.mollie.com/external/icons/payment-methods/kbc.png) [KBC / CBC](https://github.com/mollie/OpenCart/wiki/KBC-CBC)
+* ![Klarna Pay Later](https://www.mollie.com/external/icons/payment-methods/klarnapaylater.png) Klarna Pay Later
+* ![Klarna Slice It](https://www.mollie.com/external/icons/payment-methods/klarnasliceit.png) Klarna Slice It
+* ![PayPal](https://www.mollie.com/external/icons/payment-methods/paypal.png) [PayPal](https://github.com/mollie/OpenCart/wiki/PayPal)
+* ![Przelewy24](https://www.mollie.com/external/icons/payment-methods/przelewy24.png) [Przelewy24](https://github.com/mollie/OpenCart/wiki/Przelewy24)
+* ![SEPA Bank Transfer](https://www.mollie.com/external/icons/payment-methods/banktransfer.png) [SEPA Bank Transfer](https://github.com/mollie/OpenCart/wiki/Banktransfer)
+* ![SEPA Direct Debit](https://www.mollie.com/external/icons/payment-methods/directdebit.png) SEPA Direct Debit
+* ![SOFORT](https://www.mollie.com/external/icons/payment-methods/sofort.png) [SOFORT](https://github.com/mollie/OpenCart/wiki/SOFORT)
 
 ## Refunds
 * Refunds
