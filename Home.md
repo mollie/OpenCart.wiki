@@ -1,3 +1,5 @@
+![Opencart](https://www.qualityworks.eu/image/catalog/webshops/opencart.png)
+
 Welcome to the Wiki page of the Opencart plugin for Mollie.
 
 Here we will guide you through the need to knows about the plugin for Opencart.
