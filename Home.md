@@ -10,20 +10,20 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 
 ## Payment Methods
 * [Apple Pay](https://github.com/mollie/OpenCart/wiki/Apple-Pay)
-* Bancontact
-* Belfius
+* [Bancontact](https://github.com/mollie/OpenCart/wiki/Bancontact)
+* [Belfius](https://github.com/mollie/OpenCart/wiki/Belfius)
 * Credit Card
-* EPS
-* Giropay
-* iDEAL
-* KBC / CBC
+* [EPS](https://github.com/mollie/OpenCart/wiki/EPS)
+* [Giropay](https://github.com/mollie/OpenCart/wiki/Giropay)
+* [iDEAL](https://github.com/mollie/OpenCart/wiki/iDEAL)
+* [KBC / CBC](https://github.com/mollie/OpenCart/wiki/KBC-CBC)
 * Klarna Pay Later
 * Klarna Slice It
-* PayPal
-* Przelewy24
-* SEPA Bank Transfer
+* [PayPal](https://github.com/mollie/OpenCart/wiki/PayPal)
+* [Przelewy24](https://github.com/mollie/OpenCart/wiki/Przelewy24)
+* [SEPA Bank Transfer](https://github.com/mollie/OpenCart/wiki/Banktransfer)
 * SEPA Direct Debit
-* SOFORT
+* [SOFORT](https://github.com/mollie/OpenCart/wiki/SOFORT)
 
 ## Refunds
 * Refunds
