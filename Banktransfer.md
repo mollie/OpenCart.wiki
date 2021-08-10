@@ -1,3 +1,5 @@
+![SEPA Bank Transfer](https://www.mollie.com/external/icons/payment-methods/banktransfer@2x.png)
+
 Banktransfer allows you to quickly and easily accept payments through the Przelewy24. It only takes 10 minutes to start receiving payments through Banktransfer and there are no hidden fees involved, you only pay for successful transactions.
 
 ## Configuration
