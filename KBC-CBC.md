@@ -1,3 +1,5 @@
+![KBC/CBC](https://www.mollie.com/external/icons/payment-methods/kbc@2x.png)
+
 Mollie allows you to quickly and easily accept payments through the KBC/CBC Payment Button. It only takes 10 minutes to start receiving payments through the KBC/CBC Payment Button and there are no hidden fees involved, you only pay for successful transactions.
 
 ## Configuration
