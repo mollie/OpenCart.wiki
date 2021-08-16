@@ -26,7 +26,7 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 * ![Paysafecard](https://www.mollie.com/external/icons/payment-methods/paysafecard.png) Paysafecard
 * ![Przelewy24](https://www.mollie.com/external/icons/payment-methods/przelewy24.png) [Przelewy24](https://github.com/mollie/OpenCart/wiki/Przelewy24)
 * ![SEPA Bank Transfer](https://www.mollie.com/external/icons/payment-methods/banktransfer.png) [SEPA Bank Transfer](https://github.com/mollie/OpenCart/wiki/Banktransfer)
-* ![SEPA Direct Debit](https://www.mollie.com/external/icons/payment-methods/directdebit.png) SEPA Direct Debit
+* ![SEPA Direct Debit](https://www.mollie.com/external/icons/payment-methods/directdebit.png) [SEPA Direct Debit](https://github.com/mollie/OpenCart/wiki/SEPA-Direct_Debit)
 * ![SOFORT](https://www.mollie.com/external/icons/payment-methods/sofort.png) [SOFORT](https://github.com/mollie/OpenCart/wiki/SOFORT)
 
 ## Refunds
