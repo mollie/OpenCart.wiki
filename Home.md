@@ -5,7 +5,7 @@ Welcome to the Wiki page of the Opencart plugin for Mollie.
 Here we will guide you through the need to knows about the plugin for Opencart.
 
 ## Installation
-* Installation
+* [Installation](https://github.com/mollie/OpenCart/wiki/Installation)
 
 ## Configuration
 * Plugin Configuration
