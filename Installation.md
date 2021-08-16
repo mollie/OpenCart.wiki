@@ -1,6 +1,6 @@
-* Mollie Account
-* Install Plugin
-* Finalizing Steps
+* [Mollie Account](https://github.com/mollie/OpenCart/wiki/Installation/#1-mollie-account)
+* [Install Plugin](https://github.com/mollie/OpenCart/wiki/Installation/#2-install-plugin)
+* [Finalizing Steps](https://github.com/mollie/OpenCart/wiki/Installation/#3-finalizing-steps)
 ### 1. Mollie Account
 First you need your own Mollie Account.
 
