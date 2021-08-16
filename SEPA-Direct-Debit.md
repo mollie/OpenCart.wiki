@@ -1,6 +1,6 @@
 ![SEPA](https://www.mollie.com/external/icons/payment-methods/directdebit@2x.png)
 
-SEPA allows you to quickly and easily accept payments through automated SEPA payments. It only takes 10 minutes to start receiving payments through SEPA and there are no hidden fees involved, you only pay for successful transactions.
+Mollie allows you to quickly and easily accept payments through automated SEPA payments. It only takes 10 minutes to start receiving payments through SEPA and there are no hidden fees involved, you only pay for successful transactions.
 
 ## Configuration
 * Make sure SEPA Direct Debit is activated on your Mollie Dashboard
