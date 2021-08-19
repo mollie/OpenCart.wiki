@@ -1,8 +1,8 @@
 * [Settings](#settings)
 * [Payment Method](#payment-method)
-* Payment Statuses
-* Email
-* Support
+* [Payment Statuses](#payment-statuses)
+* [Email](#email)
+* [Support](#support)
 
 Please configure these settings to make sure the communication from and to Mollie works correctly.
 
@@ -61,7 +61,7 @@ On this tab, you can activate each individual payment method for your store. It 
 |Total - Minimum|Show this payment method when the order total (ex tax) is bigger than this amount.|
 |Total - Maximum|Show this payment method when the order total (ex tax) is smaller than this amount.|
 
-## Payment statusses
+## Payment statuses
 
 Set the order status you would like the order to go to for each status communicated back by Mollie.
 
