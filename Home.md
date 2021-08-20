@@ -9,6 +9,7 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 
 ## Configuration
 * [Plugin Configuration](https://github.com/mollie/OpenCart/wiki/Plugin-Configuration)
+* [Payment Fee Order Total](https://github.com/mollie/OpenCart/wiki/Payment-Fee-Order-Total)
 
 ## Payment Methods
 * ![Apple Pay](https://www.mollie.com/external/icons/payment-methods/applepay.png) [Apple Pay](https://github.com/mollie/OpenCart/wiki/Apple-Pay)
