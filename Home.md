@@ -30,7 +30,7 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 * ![SOFORT](https://www.mollie.com/external/icons/payment-methods/sofort.png) [SOFORT](https://github.com/mollie/OpenCart/wiki/SOFORT)
 
 ## Refunds
-* Refunds
+* [Refunds](https://github.com/mollie/OpenCart/wiki/Refunds)
 
 ## Help
 * Troubleshooting
