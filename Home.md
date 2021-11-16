@@ -30,6 +30,7 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 * ![SEPA Bank Transfer](https://www.mollie.com/external/icons/payment-methods/banktransfer.png) [SEPA Bank Transfer](https://github.com/mollie/OpenCart/wiki/Banktransfer)
 * ![SEPA Direct Debit](https://www.mollie.com/external/icons/payment-methods/directdebit.png) [SEPA Direct Debit](https://github.com/mollie/OpenCart/wiki/SEPA-Direct-Debit)
 * ![SOFORT](https://www.mollie.com/external/icons/payment-methods/sofort.png) [SOFORT](https://github.com/mollie/OpenCart/wiki/SOFORT)
+* ![Vouchers](https://www.mollie.com/external/icons/payment-methods/voucher.png) [Vouchers](https://github.com/mollie/OpenCart/wiki/Vouchers)
 
 ## Refunds
 * [Refunds](https://github.com/mollie/OpenCart/wiki/Refunds)
