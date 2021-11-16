@@ -21,6 +21,7 @@ Here we will guide you through the need to knows about the plugin for Opencart.
 * ![Giropay](https://www.mollie.com/external/icons/payment-methods/giropay.png) [Giropay](https://github.com/mollie/OpenCart/wiki/Giropay)
 * ![iDEAL](https://www.mollie.com/external/icons/payment-methods/ideal.png) [iDEAL](https://github.com/mollie/OpenCart/wiki/iDEAL)
 * ![KBC/CBC](https://www.mollie.com/external/icons/payment-methods/kbc.png) [KBC / CBC](https://github.com/mollie/OpenCart/wiki/KBC-CBC)
+* ![Klarna Pay Now](https://www.mollie.com/external/icons/payment-methods/klarnapaynow.png) [Klarna Pay Now](https://github.com/mollie/OpenCart/wiki/Klarna-Pay-Now)
 * ![Klarna Pay Later](https://www.mollie.com/external/icons/payment-methods/klarnapaylater.png) [Klarna Pay Later](https://github.com/mollie/OpenCart/wiki/Klarna-Pay-Later)
 * ![Klarna Slice It](https://www.mollie.com/external/icons/payment-methods/klarnasliceit.png) [Klarna Slice It](https://github.com/mollie/OpenCart/wiki/Klarna-Slice-It)
 * ![PayPal](https://www.mollie.com/external/icons/payment-methods/paypal.png) [PayPal](https://github.com/mollie/OpenCart/wiki/PayPal)
