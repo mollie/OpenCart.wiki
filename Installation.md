@@ -12,7 +12,7 @@ There are 2 ways to install this plugin.
 Either use the Mollie installer, available on the [Opencart marketplace](https://www.opencart.com/index.php?route=marketplace/extension/info&extension_id=45453), or download the latest release on [Github](https://github.com/mollie/OpenCart/releases/latest) and install it manually.
 
 **Install using Mollie installer from Opencart.com - only for Opencart 2.0 or higher**
-1. Download the installer from the [Opencart marketplace](https://www.opencart.com/index.php?route=marketplace/extension/info&extension_id=31135)
+1. Download the installer from the [Opencart marketplace](https://www.opencart.com/index.php?route=marketplace/extension/info&extension_id=45453)
 2. Upload the installer through the installer page in your Opencart admin panel
 3. Navigate to the payment methods in your admin panel and install the Mollie module. - The installer will now download and install the latest release from Github
 
